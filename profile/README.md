@@ -34,7 +34,7 @@ Our engineering philosophy prioritizes **determinism**, **strict data sovereignt
 
 ### Proven Enterprise Track Record
 
-- **140+ Projects Delivered:** Shipped across cybersecurity, compliance, healthcare, logistics, e-commerce, and enterprise SaaS.
+- **140+ Projects Delivered:** Shipped across hospitality, e-commerce, healthcare, cybersecurity, compliance, logistics, travel, proptech, and enterprise SaaS.
 - **50+ Global Clients:** Trusted by organizations across the United States, United Kingdom, Germany, France, India, Australia, and Europe.
 - **1,000+ Production Integrations:** Tool, database, and API pipelines built across Jira, Slack, Discord, Bitbucket, GitHub, AWS, Stripe, and Neo4j.
 - **50+ Managed Cloud Infrastructures:** Multi-cloud architectures deployed and maintained on AWS (VPC / PrivateLink), Google Cloud, Azure, and DigitalOcean.
@@ -86,9 +86,10 @@ Explore our specialized service offerings across our four primary engineering di
     </tr>
     <tr>
       <td><strong>Full-Stack & Custom Software Engineering</strong></td>
-      <td>Scalable web and mobile applications, high-throughput REST and GraphQL APIs, real-time bidirectional WebSocket systems, and graph database reverse engineering.</td>
+      <td>Scalable web and mobile applications, Shopify Plus storefronts, WordPress healthcare platforms, high-throughput REST and GraphQL APIs, real-time bidirectional WebSocket systems, and graph database reverse engineering.</td>
       <td>
         • <a href="https://www.vistaran.com/services/custom-software-development">Custom Software</a><br />
+        • <a href="https://www.vistaran.com/services/shopify-ecommerce-development">Shopify Plus &amp; E-Commerce</a><br />
         • <a href="https://www.vistaran.com/services/web-application-development">Web Applications</a><br />
         • <a href="https://www.vistaran.com/services/mobile-application-development">Mobile Applications</a><br />
         • <a href="https://www.vistaran.com/services/api-integrations">API & Third-Party Integrations</a>
@@ -198,6 +199,168 @@ A selection of proprietary products and enterprise case studies engineered by Vi
       <td>
         <code>Consumer Tech</code><br />
         <code>React Native</code> <code>Laravel</code> <code>MySQL</code>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <a href="https://www.vistaran.com/platform"><strong>Vistaran AI Node</strong></a><br />
+        <sub><a href="https://www.vistaran.com/products">Shipped Products →</a></sub>
+      </td>
+      <td>Multi-agent control plane for Support, Sales, Marketing, SEO, Finance, HR, and Operations agents, with persistent permissioned memory, MCP tool execution, and private VPC guardrails. Production proof includes Boomerr.ai alongside Genuo.ai and SEO Wizard.</td>
+      <td>
+        <code>AI Runtime</code><br />
+        <code>MCP</code> <code>Private VPC</code> <code>Agents</code>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+### Commerce, Hospitality & Client Platforms
+
+Published case studies and client work that sit alongside the flagship AI platforms. Full write-ups live on [vistaran.com/case-studies](https://www.vistaran.com/case-studies).
+
+<table>
+  <thead>
+    <tr>
+      <th width="32%">Project / Client</th>
+      <th width="48%">What We Shipped</th>
+      <th width="20%">Domain & Stack</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>
+        <a href="https://www.vistaran.com/case-studies/charlottes-web"><strong>Charlotte's Web</strong></a><br />
+        <sub><a href="https://www.charlottesweb.com/">charlottesweb.com →</a></sub>
+      </td>
+      <td>Enterprise Shopify Plus storefront for a global hemp and botanical wellness brand: high-volume catalog merchandising, subscribe-and-save flows, WCAG 2.1 AA accessibility, and Core Web Vitals performance engineering.</td>
+      <td>
+        <code>E-Commerce</code><br />
+        <code>Shopify Plus</code> <code>Liquid</code> <code>ReCharge</code>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <a href="https://www.vistaran.com/case-studies/the-alive"><strong>TheAlive</strong></a><br />
+        <sub><a href="https://thealive.in/">thealive.in →</a></sub>
+      </td>
+      <td>Direct-to-consumer Shopify storefront for a streetwear label, built from the ground up with a multi-size catalog, express checkout, and a mobile-first theme.</td>
+      <td>
+        <code>D2C Retail</code><br />
+        <code>Shopify</code> <code>Liquid</code> <code>JavaScript</code>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <a href="https://www.vistaran.com/case-studies/minor-hotels-guest-data"><strong>Minor Hotels Guest Data Platform</strong></a><br />
+        <sub>Oaks, Avani, Anantara, and related Minor brands</sub>
+      </td>
+      <td>Guest data platform for Minor Hotels: profile, reservation, and stay syncing from property systems into a central store, Salesforce data management, the HostQ operations website, backend infrastructure, ongoing support and maintenance, and guest-data migration off multiple on-site computers. Brands on vistaran.com include Anantara, Avani, Elewana Collection, NH Hotels, NH Collection, nhow, Oaks, and Tivoli.</td>
+      <td>
+        <code>Hospitality</code><br />
+        <code>SQL Server</code> <code>Salesforce</code> <code>Opera PMS</code>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <a href="https://www.vistaran.com/case-studies/genuo-ai"><strong>Genuo.ai</strong></a><br />
+        <sub><a href="https://www.vistaran.com/products">AI Products →</a></sub>
+      </td>
+      <td>AI content workspace for drafting, refining, and optimizing marketing, brand, and e-commerce copy from industry templates inside one SaaS product.</td>
+      <td>
+        <code>AI SaaS</code><br />
+        <code>Full-Stack</code> <code>LLM</code>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <a href="https://www.vistaran.com/case-studies/the-society-app"><strong>The Clover App</strong></a><br />
+        <sub><a href="https://www.vistaran.com/industries/ai-for-real-estate-and-proptech">PropTech →</a></sub>
+      </td>
+      <td>Multi-tenant housing society platform covering maintenance billing, bank reconciliation, gate and visitor security, digital elections, and a Society Trust Score.</td>
+      <td>
+        <code>PropTech</code><br />
+        <code>Multi-Tenant SaaS</code> <code>RBAC</code>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <a href="https://www.vistaran.com/case-studies/the-accessbox"><strong>The Accessbox</strong></a>
+      </td>
+      <td>Marketplace for listing and sharing OTT subscription slots, with secure payments, reputation, and a buyer-seller discovery flow.</td>
+      <td>
+        <code>Marketplace</code><br />
+        <code>SaaS</code> <code>Payments</code>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <a href="https://www.vistaran.com/case-studies/help-me-buddy"><strong>Help Me Buddy</strong></a>
+      </td>
+      <td>Two-sided on-demand services platform with customer and provider apps, real-time booking, and integrated payments.</td>
+      <td>
+        <code>On-Demand</code><br />
+        <code>Mobile</code> <code>Payments</code>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <a href="https://www.vistaran.com/case-studies/desis-club"><strong>Desi's Club</strong></a>
+      </td>
+      <td>Community and membership platform with an admin portal, member app, event management, and OTP-based access.</td>
+      <td>
+        <code>Community</code><br />
+        <code>Web</code> <code>Mobile</code>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <a href="https://www.vistaran.com/case-studies/success-with-zero"><strong>Success with Zero</strong></a>
+      </td>
+      <td>Training platform and custom learning experience for freelancing, content, and online business programs, with progress analytics and AI-assisted personalization.</td>
+      <td>
+        <code>EdTech</code><br />
+        <code>LMS</code> <code>Web / Mobile</code>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <a href="https://www.vistaran.com/case-studies/upturnly"><strong>Upturnly</strong></a><br />
+        <sub><a href="https://upturnly.com/">upturnly.com →</a></sub>
+      </td>
+      <td>High-performance marketing site for a B2B outreach agency, with consultation booking, motion design, and Core Web Vitals tuning.</td>
+      <td>
+        <code>B2B Growth</code><br />
+        <code>Next.js</code> <code>TypeScript</code>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <a href="https://www.vistaran.com/case-studies/new-sonal-travels"><strong>New Sonal Travels</strong></a><br />
+        <sub><a href="https://newsonaltravels.com/">newsonaltravels.com →</a></sub>
+      </td>
+      <td>Car rental and chauffeur platform with a live fleet catalog, transparent tariffs, and one-tap WhatsApp booking.</td>
+      <td>
+        <code>Travel</code><br />
+        <code>Next.js</code> <code>WhatsApp</code>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <strong>Healthcare Platforms</strong><br />
+        <sub>
+          <a href="https://www.vistaran.com/case-studies/orlando-premier-psychiatry">Orlando Premier Psychiatry</a> ·
+          <a href="https://www.vistaran.com/case-studies/facts-recovery">FACTS Recovery</a> ·
+          <a href="https://www.vistaran.com/case-studies/delandts">DeLand Treatment Solutions</a> ·
+          <a href="https://www.vistaran.com/case-studies/solutions-healthcare">Solutions Healthcare</a> ·
+          <a href="https://www.vistaran.com/case-studies/orlandotreatmentsolutions">Orlando Treatment Solutions</a> ·
+          <a href="https://www.vistaran.com/case-studies/palmcoastts">Palm Coast Treatment Solutions</a>
+        </sub>
+      </td>
+      <td>Ongoing platform care for behavioral health and addiction-treatment practices: 24/7 uptime, HIPAA-aligned intake security, and patient booking performance.</td>
+      <td>
+        <code>Healthcare</code><br />
+        <code>WordPress</code> <code>HIPAA</code>
       </td>
     </tr>
   </tbody>
@@ -355,6 +518,9 @@ Our engineering stack reflects the tools, languages, and frameworks actively dep
   <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
   <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
   <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" alt="Angular" />
+  <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native" />
+  <img src="https://img.shields.io/badge/Shopify-7AB55C?style=flat-square&logo=shopify&logoColor=white" alt="Shopify" />
+  <img src="https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white" alt="WordPress" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
   <img src="https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="Socket.io" />
 </p>
@@ -429,7 +595,7 @@ Let’s discuss building autonomous AI systems, scaling cloud infrastructure, or
     </tr>
     <tr>
       <td><strong>✉️ Direct Inquiries</strong></td>
-      <td><a href="mailto:jay@vistaran.tech">jay@vistaran.tech</a></td>
+      <td><a href="mailto:jay@vistaran.tech">jay@vistaran.tech</a> · <a href="mailto:hr@vistaran.com">hr@vistaran.com</a></td>
     </tr>
     <tr>
       <td><strong>🏢 Corporate Headquarters</strong></td>
